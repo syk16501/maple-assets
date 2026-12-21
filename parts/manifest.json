@@ -1,5 +1,5 @@
 {
- "ver": "b9a1c5618697",
+ "ver": "62decdbfa831",
  "shas": {
   "html": "65bee2379d0d",
   "core": "6d749fa2542a",
@@ -7,7 +7,7 @@
   "guard": "c2a43f584679",
   "exp": "d48a92b08517",
   "buff": "dd7c0a42df2f",
-  "notify": "930923132855",
+  "notify": "c818729035e9",
   "drop": "3308edab027f"
  },
  "parts": [
